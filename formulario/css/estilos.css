@@ -1,0 +1,70 @@
+body{
+    margin: 0; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    
+}
+
+.fundo {
+    min-width: 100%;
+    min-height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    position: fixed;
+    
+}
+
+.central {
+    background: rgba(255, 255, 255, 0.02);
+    width: 500px;
+    height: 250px;
+    border-radius: 20px;
+    backdrop-filter: blur(5px);
+    box-shadow: 1px 1px 8px red;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.central span {
+    font-size: 30px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: white
+}
+
+.central #real {
+    width: 300px;
+    height: 25px;
+    margin-top: 20px;
+    margin-bottom: 30px;
+    border-radius: 20px;
+    border: none;
+    padding: 8px;
+}
+
+.central #real:focus {
+    background: rgb(235, 235, 235);
+}
+
+.central #botao {
+    background: linear-gradient(90deg, rgba(0, 0, 0, 1) 0%, rgba(110, 0, 0, 1) 100%);
+    color: white;
+    font-size: 20px;
+    text-transform: uppercase;
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.central #botao:hover {
+    color: brown;
+    transform: translateY(-3px);
+}
+
+.central #botao:active {
+    transform: translateY(0);
+}
